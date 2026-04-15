@@ -1,0 +1,15 @@
+{
+  "name": "react-vue-demo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:react": "npm run dev -w react-button-wc",
+    "dev:vue": "npm run dev -w vue3-app",
+    "build:react": "npm run build -w react-button-wc",
+    "build:all": "npm run build -w react-button-wc && npm run build -w vue3-app",
+    "install:all": "npm install && npm install -w react-button-wc && npm install -w vue3-app"
+  }
+}
